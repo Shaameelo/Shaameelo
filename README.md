@@ -1,6 +1,6 @@
 # Hola, soy Samuel 👋
 
-**Software · sistemas · seguridad**
+**Software · Sistemas · Seguridad**
 
 Me interesa entender cómo funcionan los sistemas: desde el desarrollo de software hasta la infraestructura y la seguridad. Estoy construyendo mi camino desde los fundamentos, con curiosidad y práctica.
 
