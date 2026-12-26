@@ -1,3 +1,5 @@
+![Banner tecnológico verde y cian](banner-github.png)
+
 # Hola, soy Samuel 👋
 
 **Software · Sistemas · Seguridad**
