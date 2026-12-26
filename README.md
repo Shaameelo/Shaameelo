@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hola, soy Samuel 👋
 
-<!--
-**Shaameelo/Shaameelo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software · sistemas · seguridad**
 
-Here are some ideas to get you started:
+Me interesa entender cómo funcionan los sistemas: desde el desarrollo de software hasta la infraestructura y la seguridad. Estoy construyendo mi camino desde los fundamentos, con curiosidad y práctica.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧭 Mi rumbo
+
+| Área | Lo que quiero explorar |
+| --- | --- |
+| 💻 Software | Fundamentos de programación, Java y bases de datos. |
+| 🐧 Sistemas | Linux, administración e infraestructura. |
+| 🔐 Seguridad | Ciberseguridad y protección de sistemas. |
+| ⚙️ Plataformas | Platform Engineering y DevSecOps como metas de aprendizaje. |
+
+## 🌱 Mi enfoque
+
+Aprender desde cero, entender el porqué de las cosas y convertir el conocimiento en práctica. Mi objetivo es desarrollar autonomía para crear, proteger y administrar sistemas.
+
+> Un paso a la vez, pero siempre construyendo.
